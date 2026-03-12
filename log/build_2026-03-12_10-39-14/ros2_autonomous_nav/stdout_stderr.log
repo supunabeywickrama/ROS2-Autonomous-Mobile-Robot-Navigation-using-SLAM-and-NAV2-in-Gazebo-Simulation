@@ -1,0 +1,46 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/ros2_autonomous_nav
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/launch/navigation_launch.py
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/launch/slam_launch.py
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/config/nav2_params.yaml
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/worlds/custom_world.world
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ament_index/resource_index/package_run_dependencies/ros2_autonomous_nav
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ament_index/resource_index/parent_prefix_path/ros2_autonomous_nav
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/environment/ament_prefix_path.sh
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/environment/ament_prefix_path.dsv
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/environment/path.sh
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/environment/path.dsv
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/local_setup.bash
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/local_setup.sh
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/local_setup.zsh
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/local_setup.dsv
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/package.dsv
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ament_index/resource_index/packages/ros2_autonomous_nav
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/cmake/ros2_autonomous_navConfig.cmake
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/cmake/ros2_autonomous_navConfig-version.cmake
+-- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/ros2_autonomous_nav/share/ros2_autonomous_nav/package.xml

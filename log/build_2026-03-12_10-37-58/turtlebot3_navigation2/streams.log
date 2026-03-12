@@ -1,0 +1,53 @@
+[0.022s] Invoking command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/src/turtlebot3/turtlebot3_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2
+[0.163s] -- The C compiler identification is GNU 13.3.0
+[0.312s] -- The CXX compiler identification is GNU 13.3.0
+[0.340s] -- Detecting C compiler ABI info
+[0.507s] -- Detecting C compiler ABI info - done
+[0.519s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.519s] -- Detecting C compile features
+[0.520s] -- Detecting C compile features - done
+[0.531s] -- Detecting CXX compiler ABI info
+[0.660s] -- Detecting CXX compiler ABI info - done
+[0.671s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.671s] -- Detecting CXX compile features
+[0.672s] -- Detecting CXX compile features - done
+[0.683s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.889s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.990s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.216s] -- Configuring done (1.2s)
+[1.221s] -- Generating done (0.0s)
+[1.224s] -- Build files have been written to: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2
+[1.233s] Invoked command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/src/turtlebot3/turtlebot3_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2
+[1.233s] Invoking command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2 -- -j16 -l16
+[1.290s] Invoked command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2 -- -j16 -l16
+[1.303s] Invoking command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2
+[1.315s] -- Install configuration: ""
+[1.316s] -- Execute custom install script
+[1.316s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/launch/navigation2.launch.py
+[1.330s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/map/map.pgm
+[1.343s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/map/map.yaml
+[1.355s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/burger.yaml
+[1.368s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/burger_cam.yaml
+[1.381s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/burger.yaml
+[1.393s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/burger_cam.yaml
+[1.405s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/waffle.yaml
+[1.418s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/humble/waffle_pi.yaml
+[1.429s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/waffle.yaml
+[1.441s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/param/waffle_pi.yaml
+[1.453s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/rviz/tb3_navigation2.rviz
+[1.464s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/ament_index/resource_index/package_run_dependencies/turtlebot3_navigation2
+[1.477s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/ament_index/resource_index/parent_prefix_path/turtlebot3_navigation2
+[1.489s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/ament_prefix_path.sh
+[1.501s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/ament_prefix_path.dsv
+[1.514s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/path.sh
+[1.527s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/environment/path.dsv
+[1.542s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.bash
+[1.555s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.sh
+[1.570s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.zsh
+[1.583s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/local_setup.dsv
+[1.597s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/package.dsv
+[1.609s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/ament_index/resource_index/packages/turtlebot3_navigation2
+[1.620s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/cmake/turtlebot3_navigation2Config.cmake
+[1.633s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/cmake/turtlebot3_navigation2Config-version.cmake
+[1.645s] -- Symlinking: /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/install/turtlebot3_navigation2/share/turtlebot3_navigation2/package.xml
+[1.659s] Invoked command in '/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_navigation2

@@ -1,0 +1,1 @@
+/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3/ament_cmake_core/turtlebot3Config-version.cmake

@@ -1,0 +1,1 @@
+/home/supun/ROS2-Autonomous-Mobile-Robot-Navigation-using-SLAM-and-NAV2-in-Gazebo-Simulation/build/turtlebot3_msgs/rosidl_generator_cpp/turtlebot3_msgs/msg/detail/version_info__type_support.hpp
